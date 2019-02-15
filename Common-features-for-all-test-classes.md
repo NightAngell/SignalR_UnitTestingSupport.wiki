@@ -11,8 +11,8 @@
 ```
 For example:
 ```csharp
- _exampleHub = new ExampleHub();
- AssignToHubRequiredProperties(_exampleHub);
+ var exampleHub = new ExampleHub();
+ AssignToHubRequiredProperties(exampleHub);
 ```
 
 ## ContextMock 
