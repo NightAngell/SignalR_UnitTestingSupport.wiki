@@ -1,3 +1,20 @@
+## Assign required properties to hub (Important for all test clases)
+> ```AssignToHubRequiredProperties``` is responsible for assign ```Context, Groups, Clients``` mocks to ```Hub (Hub<T>)```.
+
+> Throws NullArgumentException if We pass null as parameter
+```csharp
+  //For Hub
+  public void AssignToHubRequiredProperties(Hub hub);
+
+  //For Hub<T>
+  public void AssignToHubRequiredProperties(Hub<T> hub);
+```
+For example:
+```csharp
+ _exampleHub = new ExampleHub();
+ AssignToHubRequiredProperties(_exampleHub);
+```
+
 ## ContextMock 
 ```csharp
 //Mock for Microsoft.AspNetCore.SignalR.Hub.Context
