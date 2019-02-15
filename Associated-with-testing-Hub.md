@@ -31,7 +31,8 @@
    AssignToHubRequiredProperties(exampleHub);
    
    //Act
-   //DoSomething call Clients.Caller.SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
+   //Assume DoSomething call inside:
+   //Clients.Caller.SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
    exampleHub.DoSomething();
 
    //Assert
