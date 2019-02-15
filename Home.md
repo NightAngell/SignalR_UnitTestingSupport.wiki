@@ -1,5 +1,4 @@
-# Welcome to the SignalR_UnitTestingSupport wiki!
-To use this lib you need basic knowleage about:
+## To use this lib you need basic knowleage about:
 Moq: https://github.com/Moq/moq4/wiki/Quickstart
 
 ## And
