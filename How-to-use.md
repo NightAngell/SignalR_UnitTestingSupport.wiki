@@ -1,4 +1,4 @@
-# How to use it
+# How to use
 After you add nuget to your test project, SignalR_UnitTestingSupport is ready to use.
 Create test class for hub for example:
 ```csharp
