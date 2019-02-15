@@ -20,11 +20,13 @@ For example:
 //Mock for Microsoft.AspNetCore.SignalR.Hub.Context
 public Mock<HubCallerContext> ContextMock { get; internal set; }
 ```
-It have only one setup for now.
+It have only two setups.
 ```csharp 
 ContextMock.Setup(x => x.Items).Returns(ItemsFake);
+
+//Conn id is guid. It is different in each test. But is same in scope of test.
+ContextMock.Setup(x => x.ConnectionId).Returns(connId);
 ```
-> I have plan to add setup for connectionId in the next version (TODO).
 
 ## ItemsFake
 ```csharp
@@ -65,10 +67,12 @@ public Mock<IGroupManager> GroupsMock { get; internal set; }
  public void VerifySomebodyAddedToGroup(Times times);
  public void VerifySomebodyAddedToGroup(Times times, string groupName);
  public void VerifySomebodyAddedToGroup(Times times, string groupName, string connectionId);
+ public void VerifyUserAddedToGroupByConnId(Times times, string connectionId);
 
  public void VerifySomebodyRemovedFromGroup(Times times);
  public void VerifySomebodyRemovedFromGroup(Times times, string groupName);
- public void VerifySomebodyRemovedFromGroup(Times times, string groupName, string connectionId)
+ public void VerifySomebodyRemovedFromGroup(Times times, string groupName, string connectionId);
+ public void VerifyUserRemovedFromGroupByConnId(Times times, string connectionId);
 ```
 Of course instead of this methods you can use GroupsMocks directly, for example:
 ```csharp
