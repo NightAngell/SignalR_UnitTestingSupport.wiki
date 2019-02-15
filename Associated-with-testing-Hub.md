@@ -1,7 +1,7 @@
 # List of preconfigured mocks.
 
 ```csharp
-   public Mock<IHubCallerClients> ClientsMock { get; private set; }
+   private Mock<IHubCallerClients> ClientsMock { get; private set; }
 
    public Mock<IClientProxy> ClientsAllMock { get; private set; }
    public Mock<IClientProxy> ClientsAllExceptMock { get; private set; }
@@ -17,4 +17,54 @@
    public Mock<IClientProxy> ClientsUsersMock { get; private set; }
 ```
 # How test Hub using this mocks?
-//TODO
+1. Create Hub
+2. Assign to Hub required properties using ```AssignToHubRequiredProperties```
+3. Invoke Hub method
+4. Verify (Below example how do this)
+
+## For example
+```csharp
+ public void TestedMethodName_TestScenario_ExpectedResult()
+ {
+   //Arrange
+   var exampleHub = new ExampleHub();
+   AssignToHubRequiredProperties(exampleHub);
+   
+   //Act
+   exampleHub.SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
+
+   //Assert
+   //Here we must use SendCoreAsync instead of SendAsync, because SendAsync is static method (extension method)
+   //This is no big problem see SendAsync vs SendCoreAsync below.
+   ClientsCallerMock
+       .Verify(
+           x => x.SendCoreAsync(
+              "NotifyAboutSomethingAwesome", 
+              new object[] {"First argument" ,  "SecondArgument"}, 
+              It.IsAny<CancellationToken>())
+       );
+ }
+
+```
+# SendAsync vs SendCoreAsync
+SendAsync method is extension method (static method) then we cannot mock it. But, it use internally SendCoreAsync, then we can use it instead. For example:
+```csharp
+ //Instead this
+ ClientsCallerMock
+       .Verify(
+           x => x.SendAsync(
+              "NotifyAboutSomethingAwesome", 
+              "First argument",
+              "SecondArgument", 
+              It.IsAny<CancellationToken>())
+       );
+
+ //We can use this, and this simple trick resolve entire problem.
+ ClientsCallerMock
+       .Verify(
+           x => x.SendCoreAsync(
+              "NotifyAboutSomethingAwesome", 
+              new object[] {"First argument" ,  "SecondArgument"}, 
+              It.IsAny<CancellationToken>())
+       );
+```
