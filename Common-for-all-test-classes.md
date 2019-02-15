@@ -83,4 +83,3 @@ Of course instead of this methods you can use GroupsMocks directly, for example:
        times
  );
 ```
-> For now, there is no VerifySomebodyRemovedFromGroup(Times times, string connectionId), but I plan add it in the next version (TODO)
