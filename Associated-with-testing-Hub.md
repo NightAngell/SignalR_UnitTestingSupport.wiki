@@ -47,7 +47,8 @@
 
 ```
 # SendAsync vs SendCoreAsync
-SendAsync method is extension method (static method) then we cannot mock it. But, it use internally SendCoreAsync, then we can use it instead. For example:
+SendAsync method is extension method (static method) then we cannot mock it. But, it use internally SendCoreAsync, 
+then we can use it instead. For example:
 ```csharp
  //Instead this
  ClientsCallerMock
