@@ -64,7 +64,7 @@ SendAsync method is extension method (static method) then we cannot mock it. But
        .Verify(
            x => x.SendCoreAsync(
               "NotifyAboutSomethingAwesome", 
-              new object[] {"First argument" ,  "SecondArgument"}, 
+              new object[] {"First argument" , "SecondArgument"}, 
               It.IsAny<CancellationToken>())
        );
 ```
