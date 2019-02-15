@@ -6,15 +6,13 @@
 ```
 ## DbInMemorySqlite
 ```csharp
- //Relational database in memory. It provide pure instance without any data for every test and dispatch that instance after 
- //every test. During instance creation it ensure if db is created.
+ //Relational database in memory. During instance creation it ensure if db is created.
  //https://docs.microsoft.com/pl-pl/ef/core/miscellaneous/testing/sqlite
  public TDbContext DbInMemorySqlite;
 ```
 ## DbInMemory
 ```csharp
- //Database in memory (not really relational). It provide pure instance without any data for every test and dispatch that 
- //instance after every test. During instance creation it ensure if db is created.
+ //Database in memory (not really relational). During instance creation it ensure if db is created.
  //https://docs.microsoft.com/pl-pl/ef/core/miscellaneous/testing/in-memory
  public TDbContext DbInMemory;
 ```
