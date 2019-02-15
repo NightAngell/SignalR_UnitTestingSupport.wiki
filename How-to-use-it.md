@@ -1,0 +1,28 @@
+# How to use it
+After you add nuget to your test project, SignalR_UnitTestingSupport is ready to use.
+Create test class for hub for example:
+```csharp
+class ExampleHubTests {}
+```
+And then:
+#### 1. For testing ```Hub```
+```csharp
+class ExampleHubTests : HubUnitTestsBase {}
+```
+#### 2. For testing ```Hub<T>```
+```csharp
+class ExampleHubTests : HubUnitTestsBase<T> {}
+```
+#### 3. For testing ```Hub``` with ```EntityFrameworkCore DbContext```
+```csharp
+class ExampleHubTests : HubUnitTestsWithEF<TDbContext> {}
+```
+> TDbContext is any class which inherit from ```Microsoft.EntityFrameworkCore.DbContext``` od DbContext itself.
+#### 4. For testing ```Hub<T>``` with ```EntityFrameworkCore DbContext```
+```csharp
+class ExampleHubTests : HubUnitTestsWithEF<T, TDbContext> {}
+```
+> TDbContext is any class which inherit from ```Microsoft.EntityFrameworkCore.DbContext``` od DbContext itself.
+
+### Important
+```HubUnitTestsBaseCommon``` is internal class (it must be marked by code as public). Do not use it.
