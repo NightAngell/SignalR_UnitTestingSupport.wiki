@@ -1,3 +1,4 @@
+For AspNetCore 2.1+.
 ## To use this lib you need basic knowleage about:
 Moq: https://github.com/Moq/moq4/wiki/Quickstart
 
