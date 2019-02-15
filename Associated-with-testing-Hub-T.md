@@ -16,8 +16,8 @@
   public Mock<TIHubResponses> ClientsUsersMock { get; private set; }
 ```
 # How test Hub using this mocks?
-1. Create ```Hub<TIHubResponses>```
-2. Assign to ```Hub<TIHubResponses>``` required properties using ```AssignToHubRequiredProperties```
+1. Create Hub
+2. Assign to Hub required properties using ```AssignToHubRequiredProperties```
 3. Invoke Hub method
 4. Verify (Below example how do this)
 
