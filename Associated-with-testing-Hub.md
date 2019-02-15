@@ -35,7 +35,6 @@
    //Clients
    //  .Caller
    //     .SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
-   //
    exampleHub.DoSomething();
 
    //Assert
