@@ -1,10 +1,14 @@
 > ### All db providers (including mock by default) are internal lazy loaded, so don`t worry about performance.
+
+> You can use this features both with HubUnitTestsWithEF<TDbContext> and HubUnitTestsWithEF<T, TDbContext>
+
 ## DbContextMock
 ```csharp
  //By default, pure TDbContext mock, without any setup.
  public Mock<TDbContext> DbContextMock;
 ```
 ## DbInMemorySqlite
+> #### DbInMemorySqlite is normal DbContext's (But with in Sqlite in memory provider), and you should use it as normal DbContext`s.
 ```csharp
  //Relational database in memory. 
  //During instance creation it ensure if db is created.
@@ -12,6 +16,7 @@
  public TDbContext DbInMemorySqlite;
 ```
 ## DbInMemory
+> #### DbInMemory is normal DbContext's (But with in memory provider), and you should use it as normal DbContext`s.
 ```csharp
  //Database in memory (not really relational). 
  //During instance creation it ensure if db is created.
