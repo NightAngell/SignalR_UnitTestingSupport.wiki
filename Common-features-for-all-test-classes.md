@@ -7,7 +7,7 @@ It have only one setup for now.
 ```csharp 
 ContextMock.Setup(x => x.Items).Returns(ItemsFake);
 ```
-I have plan to add setup for connectionId in the next version (TODO).
+> I have plan to add setup for connectionId in the next version (TODO).
 
 ## ItemsFake
 ```csharp
