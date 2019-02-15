@@ -32,7 +32,10 @@
    
    //Act
    //Assume DoSomething call inside:
-   //Clients.Caller.SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
+   //Clients
+   //  .Caller
+   //     .SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
+   //
    exampleHub.DoSomething();
 
    //Assert
