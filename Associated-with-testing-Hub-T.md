@@ -30,7 +30,11 @@
    AssignToHubRequiredProperties(exampleHub);
    
    //Act
-   exampleHub.NotifyAboutSomethingAwesome("First argument", "SecondArgument");
+   //Assume DoSomething call inside:
+   //Clients
+   //  .Caller
+   //    .NotifyAboutSomethingAwesome("First argument", "SecondArgument");
+   exampleHub.DoSomething()
 
    //Assert
    ClientsCallerMock.Verify(
