@@ -34,7 +34,8 @@
    exampleHub.SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
 
    //Assert
-   //Here we must use SendCoreAsync instead of SendAsync, because SendAsync is static method (extension method)
+   //Here we must use SendCoreAsync instead of SendAsync, 
+   //because SendAsync is static method (extension method)
    //This is no big problem see SendAsync vs SendCoreAsync below.
    ClientsCallerMock
        .Verify(
