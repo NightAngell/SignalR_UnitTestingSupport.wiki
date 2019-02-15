@@ -24,4 +24,4 @@ class ExampleHubTests : HubUnitTestsWithEF<T, TDbContext> {}
 > TDbContext is any class which inherit from ```Microsoft.EntityFrameworkCore.DbContext``` od DbContext itself.
 
 ### Important
-```HubUnitTestsBaseCommon``` is internal class (it must be marked by code as public). Do not use it.
+```HubUnitTestsBaseCommon``` is internal class (it must be marked by code as public, because it contain common code for all base classes). Do not use it by itself.
