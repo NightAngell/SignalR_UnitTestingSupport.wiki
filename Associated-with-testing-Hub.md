@@ -31,7 +31,8 @@
    AssignToHubRequiredProperties(exampleHub);
    
    //Act
-   exampleHub.SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
+   //DoSomething call Clients.Caller.SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
+   exampleHub.DoSomething();
 
    //Assert
    //Here we must use SendCoreAsync instead of SendAsync, 
