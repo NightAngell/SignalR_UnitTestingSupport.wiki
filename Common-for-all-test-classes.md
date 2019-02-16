@@ -47,12 +47,11 @@ if(!ItemsFake.ContainsValue("value"))
   throw new Exception("Context items not contain required value")
 }
 
-//For Nunit: throw new AssertionException($"Context items don`t contain that key-value pair: {key}-{value}");
 VerifyContextItemsContainKeyValuePair("key", "value");
 ```
 ### Usefull methods assoctiated with ItemsFake
 ```csharp
- //For NUnit: Throw AssertionException when context items not contain that key value pair
+
  public void VerifyContextItemsContainKeyValuePair(object key, object value)
 ```
 ## GroupsMock
