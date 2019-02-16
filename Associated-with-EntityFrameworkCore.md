@@ -1,4 +1,4 @@
-> ### All this DbContext`s (including mock by default) are lazy loaded, so don`t worry about performance.
+> ### All this DbContext's (including mock by default) are lazy loaded, so don`t worry about performance.
 
 > You can use this features both with 
 > HubUnitTestsWithEF<TDbContext> 
