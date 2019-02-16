@@ -1,4 +1,4 @@
-> ### All db providers (including mock by default) are internal lazy loaded, so don`t worry about performance.
+> ### All db providers (including mock by default) are lazy loaded, so don`t worry about performance.
 
 > You can use this features both with 
 > HubUnitTestsWithEF<TDbContext> 
