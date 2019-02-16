@@ -16,6 +16,7 @@
    public Mock<IClientProxy> ClientsUserMock { get; private set; }
    public Mock<IClientProxy> ClientsUsersMock { get; private set; }
 ```
+> Important. Do not use ClientsMock directly. By project it should be private, but by my mistake I make it public.
 # How test Hub using this mocks?
 1. Create Hub
 2. Assign to Hub required properties using ```AssignToHubRequiredProperties```
