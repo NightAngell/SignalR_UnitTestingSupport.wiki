@@ -1,4 +1,6 @@
-> For the latest versions of nuget see: https://www.nuget.org/packages/SignalR.UnitTestingSupport.NUnit/
+> https://www.nuget.org/packages/SignalR.UnitTestingSupport.NUnit/
+> https://www.nuget.org/packages/SignalR.UnitTestingSupport.xUnit
+
 
 #### 1. Using Visual Studio Nuget Package Manager
 > If you dont know how install nuget via Visual Studio see this: https://www.youtube.com/watch?v=jX5HlrerIos
