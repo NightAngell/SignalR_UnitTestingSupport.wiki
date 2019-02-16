@@ -16,7 +16,7 @@
   public Mock<TIHubResponses> ClientsUsersMock { get; private set; }
 ```
 # How test Hub using this mocks?
-> Important. Do not use ```ClientsMock``` directly. By project it should be private, but by my mistake I make it public. It will be marked as obsolete in the next version.
+> For NUnit: Do not use ```ClientsMock``` directly. By project it should be private, but by my mistake I make it public. It will be marked as obsolete in the next version.
 
 1. Create Hub
 2. Assign to Hub required properties using ```AssignToHubRequiredProperties```
