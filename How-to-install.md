@@ -1,5 +1,6 @@
 > https://www.nuget.org/packages/SignalR.UnitTestingSupport.NUnit/
-> https://www.nuget.org/packages/SignalR.UnitTestingSupport.xUnit
+> https://www.nuget.org/packages/SignalR.UnitTestingSupport.xUnit/
+https://www.nuget.org/packages/SignalR.UnitTestingSupport.MSTest/
 
 
 #### 1. Using Visual Studio Nuget Package Manager
