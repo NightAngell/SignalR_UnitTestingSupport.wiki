@@ -1,8 +1,8 @@
 > ### All this DbContext's (including mock by default) are lazy loaded, so don`t worry about performance.
 
 > You can use this features both with 
-> HubUnitTestsWithEF<TDbContext> 
-> and HubUnitTestsWithEF<T, TDbContext>
+> ```HubUnitTestsWithEF<TDbContext>```
+> and ```HubUnitTestsWithEF<T, TDbContext>```
 
 ## DbContextMock
 ```csharp
