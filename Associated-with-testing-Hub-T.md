@@ -1,6 +1,6 @@
 # List of preconfigured mocks.
 ```csharp
-  private Mock<IHubCallerClients<TIHubResponses>> ClientsMock { get; private set; }
+  public Mock<IHubCallerClients<TIHubResponses>> ClientsMock { get; private set; }
 
   public Mock<TIHubResponses> ClientsAllMock { get; private set; }
   public Mock<TIHubResponses> ClientsAllExceptMock { get; private set; }
@@ -16,7 +16,7 @@
   public Mock<TIHubResponses> ClientsUsersMock { get; private set; }
 ```
 # How test Hub using this mocks?
-> For NUnit: Do not use ```ClientsMock``` directly. By project it should be private, but by my mistake I make it public. It will be marked as obsolete in the next version.
+> Do not use ```ClientsMock``` directly to verify its child (child is for example: Clients.Caller). Use child mock instead to do this (for Clients.Caller it is ClientsCallerMock). Direct use of ```ClientsMock``` can cause unexpected behaviour when you try verify something.
 
 1. Create Hub
 2. Assign to Hub required properties using ```AssignToHubRequiredProperties```
