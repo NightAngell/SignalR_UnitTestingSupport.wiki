@@ -4,7 +4,7 @@
 ```SignalR_UnitTestingSupport[ name of testing framework ].```
 2. Add AspNetCore.SignalR.UnitTestingSupport.Common nuget to your project.
 3. Create Hubs folder inside main project directory.
-4. Create HubUnitTestsBase.cs file inside Hub folder. 
+4. Create HubUnitTestsBase.cs file inside Hub directory. 
 
 5. Copy this and paste to that file. Don't change class name (cause docs). Remove unnecessary comments. Add required usings.
 ```csharp
