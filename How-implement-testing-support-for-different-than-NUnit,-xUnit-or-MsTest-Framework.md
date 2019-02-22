@@ -1,4 +1,4 @@
-> There is one simple condition. Framework must have possibility to execute code before and after each test. If it not support that features and you still use my lib with your favourite testing framework don't worry, you still can use my lib (see : TODO).
+> There is one simple condition. Framework must have possibility to execute code before and after each test. If it not support that features and you still use my lib with your favourite testing framework don't worry, you still can use my lib (see [this](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/How-use-testing-support-if-you-don't-want-(or-you-can%60t)-use-provided-by-me-base-classes-or-your-testing-framework-don't-support-before-and-after-each-test-code-execution-features)).
 
 1. Create new class library project for .netCore (2.1+), name your project using this:
 ```SignalR_UnitTestingSupport[ name of testing framework ].```
