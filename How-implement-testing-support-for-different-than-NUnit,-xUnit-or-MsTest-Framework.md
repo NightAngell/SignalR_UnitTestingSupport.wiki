@@ -88,3 +88,4 @@ public abstract class HubUnitTestsWithEF<TIHubResponses, TDbContext>
    }
 }
 ```
+> ### Support for IHubContext is also implementend now, cause it`s fully implemented in: AspNetCore.SignalR.UnitTestingSupport.Common 
