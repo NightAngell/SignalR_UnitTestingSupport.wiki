@@ -35,6 +35,8 @@ For example we have Hub which is dependend from DbContext. However We testing me
  public void TestingMethod_TestScenario_ExpectedResult()
  {
      //Arrange
+     //Let's assume we have table with notes
+     var note = new Note { Title="Lorem", Content="Ipsum"};
      DbInMemorySqlite.Notes.Add(note);
      DbInMemorySqlite.SaveChanges();
      ...
