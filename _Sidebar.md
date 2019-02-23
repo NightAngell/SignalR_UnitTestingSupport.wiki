@@ -11,5 +11,8 @@
 2. [```Hub<T> Tests```](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-testing-Hub-T)
 3. [EntityFrameworkCore Support](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-EntityFrameworkCore)
 
+# If you not want (or can't) use base classes
+1. [How use testing support without base classes](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/How-use-testing-support-if-you-don't-want-(or-you-can%60t)-use-provided-by-me-base-classes-or-your-testing-framework-don't-support-before-and-after-each-test-code-execution-features)
+
 # If you want provide support for custom testing engine
 1. [How provide support for testing engine different than NUnit, xUnit or MsTest](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/How-implement-testing-support-for-different-than-NUnit,-xUnit-or-MsTest-Framework)
