@@ -11,8 +11,14 @@
 ```
 For example:
 ```csharp
- var exampleHub = new ExampleHub();
- AssignToHubRequiredProperties(exampleHub);
+ public void TestingMethodName_TestScenario_ExpectedResult()
+ {
+    var exampleHub = new ExampleHub();
+    AssignToHubRequiredProperties(exampleHub);
+    
+    //Act
+    //Assert
+ }
 ```
 
 ## ContextMock 
@@ -35,23 +41,35 @@ ContextMock.Setup(x => x.ConnectionId).Returns(connId);
 ```
 Example of use:
 ```csharp
-ItemsFake.Add("key", "value");
-...
-if(!ItemsFake.ContainsKey("key"))
-{
-  throw new Exception("Context items not contain required key")
-}
 
-if(!ItemsFake.ContainsValue("value"))
-{
-  throw new Exception("Context items not contain required value")
-}
+ public void TestingMethodName_TestScenario_ExpectedResult()
+ {
+    //Arrange
+    var exampleHub = new ExampleHub();
+    AssignToHubRequiredProperties(exampleHub);
+    
+    //You can add something before test
+    ItemsFake.Add("key", "value");
+    
+    //Act
+    ...
+    
+    //Assert
+    if(!ItemsFake.ContainsKey("key"))
+    {
+      throw new Exception("Context items not contain required key")
+    }
 
-VerifyContextItemsContainKeyValuePair("key", "value");
+    if(!ItemsFake.ContainsValue("value"))
+    {
+      throw new Exception("Context items not contain required value")
+    }
+
+    VerifyContextItemsContainKeyValuePair("key", "value");
+ }
 ```
 ### Usefull methods assoctiated with ItemsFake
 ```csharp
-
  public void VerifyContextItemsContainKeyValuePair(object key, object value)
 ```
 ## GroupsMock
