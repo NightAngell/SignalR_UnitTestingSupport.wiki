@@ -1,3 +1,5 @@
+> Knowledge from [basics](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/How-integrate-support-class-with-your-class) and [common](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Common-for-all-test-classes) are required to understand this topic.
+
 # List of preconfigured mocks.
 > For Context and Groups mocks see [here](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Common-for-all-test-classes).
 
