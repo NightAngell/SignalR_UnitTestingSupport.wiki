@@ -1,4 +1,5 @@
 # List of preconfigured mocks.
+> For Context and Groups mocks see [here](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Common-for-all-test-classes).
 
 ```csharp
    public Mock<IHubCallerClients> ClientsMock { get; private set; }
