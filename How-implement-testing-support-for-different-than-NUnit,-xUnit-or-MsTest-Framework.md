@@ -4,7 +4,7 @@
 ```SignalR_UnitTestingSupport[ name of testing framework ]```.
 2. Add AspNetCore.SignalR.UnitTestingSupport.Common nuget to your project (and your testing framework nuget).
 3. Create Hubs folder inside main project directory.
-4. Create HubUnitTestsBase.cs file inside Hub directory. 
+4. Create HubUnitTestsBase.cs file inside Hubs directory. 
 
 5. Copy this and paste to that file. Don't change class name (cause docs). Remove unnecessary comments. Add required usings.
 ```csharp
@@ -20,7 +20,7 @@ public abstract class HubUnitTestsBase : HubUnitTestsSupport
     }
 }
 ```
-6. Create HubUnitTestsBaseT.cs file inside Hub directory.
+6. Create HubUnitTestsBaseT.cs file inside Hubs directory.
 7. Copy this and paste to that file. Don't change class name (cause docs). Remove unnecessary comments. Add required usings.
 ```csharp
 public abstract class HubUnitTestsBase<TIHubResponses> : HubUnitTestsSupport<TIHubResponses>
@@ -36,7 +36,7 @@ public abstract class HubUnitTestsBase<TIHubResponses> : HubUnitTestsSupport<TIH
     }
 }
 ```
-8. Create HubUnitTestsWithEF file inside Hub directory.
+8. Create HubUnitTestsWithEF file inside Hubs directory.
 9. Copy this and paste to that file. Don't change class name (cause docs). Remove unnecessary comments. Add required usings.
 ```csharp
 public abstract class HubUnitTestsWithEF<TDbContext> : HubUnitTestsWithEFSupport<TDbContext>
@@ -61,7 +61,7 @@ public abstract class HubUnitTestsWithEF<TDbContext> : HubUnitTestsWithEFSupport
    }
 }
 ```
-10. Create HubUnitTestsWithEF` file inside Hub directory.
+10. Create HubUnitTestsWithEF` file inside Hubs directory.
 11. Copy this and paste to that file. Don't change class name (cause docs). Remove unnecessary comments. Add required usings.
 ```csharp
 public abstract class HubUnitTestsWithEF<TIHubResponses, TDbContext> 
