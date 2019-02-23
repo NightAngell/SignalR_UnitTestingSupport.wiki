@@ -30,3 +30,6 @@ class ExampleHubTests : HubUnitTestsWithEF<TDbContext> {}
 class ExampleHubTests : HubUnitTestsWithEF<T, TDbContext> {}
 ```
 > TDbContext is any class which inherit from ```Microsoft.EntityFrameworkCore.DbContext``` od DbContext itself.
+#### 5. For testing with ```IHubContext<THub>``` see [this](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-IHubContext-for-Hub).
+#### 5. For testing with ```IHubContext<THub, TIHubResponses>``` see [this](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-IHubContext-for-HubT).
+
