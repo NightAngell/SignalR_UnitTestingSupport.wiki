@@ -11,7 +11,7 @@
 ```
 For example:
 ```csharp
- public void TestingMethodName_TestScenario_ExpectedResult()
+ public void TestedMethodName_TestScenario_ExpectedResult()
  {
     var exampleHub = new ExampleHub();
     AssignToHubRequiredProperties(exampleHub);
@@ -42,7 +42,7 @@ ContextMock.Setup(x => x.ConnectionId).Returns(connId);
 Example of use:
 ```csharp
 
- public void TestingMethodName_TestScenario_ExpectedResult()
+ public void TestedMethodName_TestScenario_ExpectedResult()
  {
     //Arrange
     var exampleHub = new ExampleHub();
@@ -107,7 +107,7 @@ Of course instead of this methods you can use GroupsMocks directly, for example:
 ```
 Example of use:
 ```csharp
- public void TestingMethodName_TestScenario_ExpectedResult()
+ public void TestedMethodName_TestScenario_ExpectedResult()
  {
     var exampleHub = new ExampleHub();
     AssignToHubRequiredProperties(exampleHub);
