@@ -5,7 +5,7 @@
 ## Installation
 1. Download AspNetCore.SignalR.UnitTestingSupport.Common nuget: https://www.nuget.org/packages/AspNetCore.SignalR.UnitTestingSupport.Common/
 
-## How to use
+## How to use (example below)
 ### 1) Initialization
 ### For testing ```Hub```
 Instead inheriting from ```HubUnitTestsBase```, create instance ```HubUnitTestsSupport```.
@@ -20,7 +20,8 @@ After initialization support class call ```SetUp``` method on it`s instance.
 For testing with EF: Remember to call ```TearDown``` on support class instance after test.
 ### 3) Call tested method
 ### 4) Verify (Example below)
-## Example
+## Unit testing support base classes vs direct initialization example
+### Same test with initialization approach 
 ```csharp
   public void TestedMethodName_TestScenario_ExpectedResult()
   {
@@ -45,3 +46,37 @@ For testing with EF: Remember to call ```TearDown``` on support class instance a
        );
   }
 ```
+### Same test with base class inheritance approach 
+```csharp
+  public void TestedMethodName_TestScenario_ExpectedResult()
+  {
+     var exampleHub = new ExampleHub();
+     AssignToHubRequiredProperties(exampleHub);
+     
+     //Assume DoSomething call inside:
+     //Clients
+     //  .Caller
+     //     .SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
+     exampleHub.DoSomething();
+
+     ClientsCallerMock
+       .Verify(
+          x => x.SendCoreAsync(
+             "NotifyAboutSomethingAwesome", 
+             new object[] {"First argument" ,  "SecondArgument"}, 
+             It.IsAny<CancellationToken>())
+       );
+  }
+```
+As you can see this approaches are really similar. All differences:
+```csharp
+   var support = new HubUnitTestsSupport();
+   support.SetUp();
+   ...
+   support.AssignToHubRequiredProperties(exampleHub);
+   ...
+   support
+      .ClientsCallerMock
+```
+Then you can use same docs as for base classes.
+## [SendAsync vs SendCoreAsync](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-testing-Hub#sendasync-vs-sendcoreasync)
