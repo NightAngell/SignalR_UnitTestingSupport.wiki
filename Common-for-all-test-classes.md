@@ -56,7 +56,8 @@ VerifyContextItemsContainKeyValuePair("key", "value");
 ```
 ## GroupsMock
 ```csharp
-//Mock for Microsoft.AspNetCore.SignalR.Hub.Groups
+//When you testing Hubs: Mock for Microsoft.AspNetCore.SignalR.Hub.Groups
+//When you testing with IHubContext: Mock for Microsoft Microsoft.AspNetCore.SignalR.IHubContext.Groups
 public Mock<IGroupManager> GroupsMock { get; internal set; }
 ```
 ### Usefull methods assoctiated with GroupsMocs
@@ -85,4 +86,16 @@ Of course instead of this methods you can use GroupsMocks directly, for example:
        It.IsAny<CancellationToken>()),
        times
  );
+```
+Example of use:
+```csharp
+ public void TestingMethodName_TestScenario_ExpectedResult()
+ {
+    var exampleHub = new ExampleHub();
+    AssignToHubRequiredProperties(exampleHub);
+    
+    exampleHub.AddSomebodyToGroup();
+
+    VerifySomebodyAddedToGroup(Times.Once(), "AwesomeGroup");
+ }
 ```
