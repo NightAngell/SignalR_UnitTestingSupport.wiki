@@ -10,3 +10,6 @@
 1. [```Hub Tests```](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-testing-Hub)
 2. [```Hub<T> Tests```](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-testing-Hub-T)
 3. [EntityFrameworkCore Support](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-EntityFrameworkCore)
+
+# If you want provide support for custom testing engine
+1. https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/How-implement-testing-support-for-different-than-NUnit,-xUnit-or-MsTest-Framework
