@@ -1,3 +1,5 @@
+TODO add list of available mocks
+
 # How use it?
 1. In your test create instance of ```UnitTestingSupportForIHubContext<TNonGenericHub> where TNonGenericHub : Hub```.
 2. Inject ```UnitTestingSupportForIHubContext.IHubContextMock.Object``` where you want (for example, service).
