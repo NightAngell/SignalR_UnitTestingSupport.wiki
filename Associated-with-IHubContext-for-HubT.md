@@ -8,8 +8,10 @@
  public void TestedMethodName_TestScenario_ExpectedResult()
  {
    //Arrange
-   var iHubContextSupport = new UnitTestingSupportForIHubContext<ExampleGenericHub, IGenericHubResponses>();
-   var exampleService = new ServiceWhichUseIHubContext(iHubContextSupport.IHubContextMock.Object);
+   var iHubContextSupport 
+           = new UnitTestingSupportForIHubContext<ExampleGenericHub, IGenericHubResponses>();
+   var exampleService 
+           = new ServiceWhichUseIHubContext(iHubContextSupport.IHubContextMock.Object);
    
    //Act
    //Assume NotifyAllAboutSomething call inside:
