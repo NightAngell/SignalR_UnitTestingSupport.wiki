@@ -1,6 +1,6 @@
 > _Knowledge from [basics](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/How-integrate-support-class-with-your-class) is required to understand this topic._
 
-> ### All this DbContext's (including mock by default) are lazy loaded, so don`t worry about performance.
+> ### All this DbContext's (including mock by default) are lazy loaded, so don`t worry about performance. They are also auto disposed after use.
 
 > You can use this features both with 
 > ```HubUnitTestsWithEF<TDbContext>```
