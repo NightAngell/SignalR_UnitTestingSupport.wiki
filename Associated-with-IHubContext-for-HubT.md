@@ -19,9 +19,6 @@
    service.NotifyAllAboutSomething();
 
    //Assert
-   //Here we must use SendCoreAsync instead of SendAsync, 
-   //because SendAsync is static method (extension method)
-   //This is no big problem see SendAsync vs SendCoreAsync link below.
    iHubContextSupport.ClientsAllMock
        .Verify(
            x => x.NotifyAboutSomethingAwesome("First argument" ,  "SecondArgument"),
