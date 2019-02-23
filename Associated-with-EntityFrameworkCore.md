@@ -1,3 +1,5 @@
+> _Knowledge from [basics](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/How-integrate-support-class-with-your-class) is required to understand this topic._
+
 > ### All this DbContext's (including mock by default) are lazy loaded, so don`t worry about performance.
 
 > You can use this features both with 
@@ -26,4 +28,18 @@ For example we have Hub which is dependend from DbContext. However We testing me
  //During instance creation it ensure if db is created.
  //https://docs.microsoft.com/pl-pl/ef/core/miscellaneous/testing/in-memory
  public TDbContext DbInMemory;
+```
+
+## Example of use
+```csharp
+ public void TestingMethod_TestScenario_ExpectedResult()
+ {
+     //Arrange
+     DbInMemorySqlite.Notes.Add(note);
+     DbInMemorySqlite.SaveChanges();
+     ...
+     
+     //Act
+     //Assert
+ }
 ```
