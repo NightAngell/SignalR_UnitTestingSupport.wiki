@@ -1,4 +1,6 @@
 After you add nuget to your test project, SignalR_UnitTestingSupport is ready to use.
+> All IHubContext support classes are in ```SignalR_UnitTestingSupportCommon.IHubContextSupport``` namespace
+
 > For NUnit: All testing base classes are in ```SignalR_UnitTestingSupport.Hubs``` namespace
 
 > For xUnit: All testing base classes are in ```SignalR_UnitTestingSupportXUnit.Hubs``` namespace
@@ -28,6 +30,3 @@ class ExampleHubTests : HubUnitTestsWithEF<TDbContext> {}
 class ExampleHubTests : HubUnitTestsWithEF<T, TDbContext> {}
 ```
 > TDbContext is any class which inherit from ```Microsoft.EntityFrameworkCore.DbContext``` od DbContext itself.
-
-### Important
-```HubUnitTestsBaseCommon``` is internal class (it must be marked by code as public, because it contain common code for all base classes). Do not use it by itself.
