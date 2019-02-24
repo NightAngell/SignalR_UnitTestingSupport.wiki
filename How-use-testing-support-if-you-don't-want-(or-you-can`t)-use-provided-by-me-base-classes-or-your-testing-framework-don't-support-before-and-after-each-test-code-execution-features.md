@@ -9,13 +9,13 @@
 ## How to use (example below)
 ### 1) Initialization
 ### For testing ```Hub```
-Instead inheriting from ```HubUnitTestsBase```, create instance ```HubUnitTestsSupport```.
+Create instance ```HubUnitTestsSupport```.
 ### For testing ```Hub<T>```
-Instead inheriting from ```HubUnitTestsBase<T>```, create instance ```HubUnitTestsSupport<T>```.
+Create instance ```HubUnitTestsSupport<T>```.
 ### For testing ```Hub``` with ```Entity Framework Core```
-Instead inheriting from ```HubUnitTestsWithEF<TDbContext>```, create instance ```HubUnitTestsWithEFSupport<TDbContext>```.
+Create instance ```HubUnitTestsWithEFSupport<TDbContext>```.
 ### For testing ```Hub<T>``` with ```Entity Framework Core```
-Instead inheriting from ```HubUnitTestsWithEF<T, TDbContext>```, create instance ```HubUnitTestsWithEFSupport<T, TDbContext>```.
+Create instance ```HubUnitTestsWithEFSupport<T, TDbContext>```.
 ### 2) Setup before test and clear after test
 After initialization support class call ```SetUp``` method on it`s instance.                                      
 For testing with EF: Remember to call ```TearDown``` on support class instance after test.
