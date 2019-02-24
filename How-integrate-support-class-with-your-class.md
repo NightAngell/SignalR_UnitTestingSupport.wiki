@@ -7,6 +7,8 @@ After you add nuget to your test project, SignalR_UnitTestingSupport is ready to
 
 > For MSTest: All testing base classes are in ```SignalR_UnitTestingSupportMSTest.Hubs``` namespace
 
+## 1) Base classes approach (First approach, recommended)
+
 Create test class for hub for example:
 ```csharp
 class ExampleHubTests {}
@@ -33,3 +35,5 @@ class ExampleHubTests : HubUnitTestsWithEF<T, TDbContext> {}
 #### 5. For testing with ```IHubContext<THub>``` see [this](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-IHubContext-for-Hub).
 #### 5. For testing with ```IHubContext<THub, TIHubResponses>``` see [this](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-IHubContext-for-HubT).
 
+## 2) Testing objects approach (Alternative, if you can't use base classes). 
+How use second approach. See [this](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/How-use-testing-support-if-you-don't-want-(or-you-can%60t)-use-provided-by-me-base-classes-or-your-testing-framework-don't-support-before-and-after-each-test-code-execution-features).
