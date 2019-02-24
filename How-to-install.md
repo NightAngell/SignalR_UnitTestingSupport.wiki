@@ -22,7 +22,7 @@ dotnet add package SignalR.UnitTestingSupport.NUnit --version 1.1.0
 dotnet add package SignalR.UnitTestingSupport.xUnit --version 1.1.1
 dotnet add package SignalR.UnitTestingSupport.MSTest --version 1.1.0
 ```
-## Important!
+## Troubleshooting!
 Install ```NUnit3TestAdapter``` nuget for visual studio testing with NUnit in visual studio.                     https://www.nuget.org/packages/NUnit3TestAdapter/
 
 Install ```xunit.runner.visualstudio``` nuget for visual studio testing with xUnit.                                https://www.nuget.org/packages/xunit.runner.visualstudio/
