@@ -1,6 +1,6 @@
-> All support for hubs testing is in ```SignalR_UnitTestingSupportCommon.Hubs``` namespace
+> All support for hubs testing is in ```SignalR_UnitTestingSupportCommon.Hubs``` namespace.
 
-> All support for testing with IHubContext is in ```SignalR_UnitTestingSupportCommon.IHubContextSupport``` namespace
+> All support for testing with IHubContext is in ```SignalR_UnitTestingSupportCommon.IHubContextSupport``` namespace.
 
 ## Installation
 1. Download AspNetCore.SignalR.UnitTestingSupport.Common nuget: https://www.nuget.org/packages/AspNetCore.SignalR.UnitTestingSupport.Common/
