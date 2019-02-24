@@ -4,7 +4,7 @@
 
 ## Installation
 1. Download AspNetCore.SignalR.UnitTestingSupport.Common nuget: https://www.nuget.org/packages/AspNetCore.SignalR.UnitTestingSupport.Common/
-> At this point support for IHubContext is implemented, cause it`s fully implemented in this nuget. If you need just IHubContextSupport (without support for hubs testing) read this:  [IHubContext for Hub](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-IHubContext-for-Hub) or [IHubContext for HubT](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-IHubContext-for-HubT).
+> At this point support for IHubContext is available. See:  [IHubContext for Hub](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-IHubContext-for-Hub) or [IHubContext for HubT](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-IHubContext-for-HubT).
 
 ## How to use (example below)
 ### 1) Initialization
