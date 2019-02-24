@@ -7,7 +7,7 @@ After you add nuget to your test project, SignalR_UnitTestingSupport is ready to
 
 > For MSTest: All testing base classes are in ```SignalR_UnitTestingSupportMSTest.Hubs``` namespace
 
-## 1) Base classes approach (First approach, recommended)
+## 1) Base classes approach (Recommended)
 
 Create test class for hub for example:
 ```csharp
