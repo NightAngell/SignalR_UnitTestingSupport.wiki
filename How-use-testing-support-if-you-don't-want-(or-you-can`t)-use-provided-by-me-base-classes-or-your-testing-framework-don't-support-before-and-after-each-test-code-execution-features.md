@@ -79,5 +79,5 @@ As you can see this approaches are really similar. All differences:
    support
       .ClientsCallerMock
 ```
-Then you can use same docs as for base classes.
+Then you can use same docs as for base classes. Base classes are just a facade which automatically call setup and teardown methods using testing frameworks)
 ## [SendAsync vs SendCoreAsync](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Associated-with-testing-Hub#sendasync-vs-sendcoreasync)
