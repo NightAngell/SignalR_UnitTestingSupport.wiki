@@ -33,8 +33,10 @@
  public void TestedMethodName_TestScenario_ExpectedResult()
  {
    //Arrange
-   var iHubContextSupport = new UnitTestingSupportForIHubContext<ExampleNonGenericHub>();
-   var exampleService = new ServiceWhichUseIHubContext(unitTestingSupport.IHubContextMock.Object);
+   var iHubContextSupport 
+            = new UnitTestingSupportForIHubContext<ExampleNonGenericHub>();
+   var exampleService 
+            = new ServiceWhichUseIHubContext(unitTestingSupport.IHubContextMock.Object);
    
    //Act
    //Assume NotifyAllAboutSomething call inside:
@@ -63,8 +65,10 @@
 public void TestedMethodName_TestScenario_ExpectedResult()
  {
    //Arrange
-   var iHubContextSupport = new UnitTestingSupportForIHubContext<ExampleNonGenericHub>();
-   var exampleService = new ServiceWhichUseIHubContext(unitTestingSupport.IHubContextMock.Object);
+   var iHubContextSupport 
+           = new UnitTestingSupportForIHubContext<ExampleNonGenericHub>();
+   var exampleService 
+           = new ServiceWhichUseIHubContext(unitTestingSupport.IHubContextMock.Object);
    
    //Act
    //Assume AddUserToChatRoom call inside:
