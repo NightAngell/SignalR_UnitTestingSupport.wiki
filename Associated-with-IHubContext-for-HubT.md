@@ -65,7 +65,7 @@ public void TestedMethodName_TestScenario_ExpectedResult()
    
    //Act
    //Assume AddUserToChatRoom call inside:
-   //_exampleNonGenericHub
+   //_exampleGenericHub
    //    .Groups
    //       .AddToGroupAsync("connId", "groupName");
    service.AddUserToChatRoom("groupName");
