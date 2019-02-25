@@ -74,6 +74,7 @@ public void TestedMethodName_TestScenario_ExpectedResult()
    service.AddUserToChatRoom("groupName");
 
    //Assert
-   VerifySomebodyAddedToGroup(Times.Once(), "groupName");
+   iHubContextSupport
+         .VerifySomebodyAddedToGroup(Times.Once(), "groupName");
  }
 ```
