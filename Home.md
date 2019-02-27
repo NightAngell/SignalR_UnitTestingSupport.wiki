@@ -10,4 +10,6 @@ https://xunit.github.io/#documentation
 ### For MSTest
 https://docs.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-mstest
 
+### Is also possibility to use it with custom testing engine. See:
+1. [Custom testing engine support](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/How-implement-testing-support-for-different-than-NUnit,-xUnit-or-MsTest-Framework)
 I have hope my project will make your life better :)
