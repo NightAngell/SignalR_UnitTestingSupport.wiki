@@ -17,7 +17,7 @@ Create instance ```HubUnitTestsWithEFSupport<TDbContext>```.
 ### For testing ```Hub<T>``` with ```Entity Framework Core```
 Create instance ```HubUnitTestsWithEFSupport<T, TDbContext>```.
 ### 2) Setup before test and clear after test
-After initialization support class call ```SetUp``` method on it`s instance.                                      
+After initialization support class call ```SetUp``` method on it's instance.                                      
 For testing with EF: Remember to call ```TearDown``` on support class instance after test (and make sure it`s called even if exception is thrown during the test).
 ### 3) Call tested method
 ### 4) Verify (Example below)
