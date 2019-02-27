@@ -33,7 +33,7 @@ ContextMock.Setup(x => x.Items).Returns(ItemsFake);
 //Conn id is guid. It is different in each test. But is same in scope of test.
 ContextMock.Setup(x => x.ConnectionId).Returns(connId);
 ```
-> If you get NullReferenceException when you try testing using my lib, probably you forgot to setup another required property of Context.
+> If you get NullReferenceException when you try testing using my lib, probably you forgot to setup another required for your test case property of Context.
 
 ## ItemsFake
 ```csharp
