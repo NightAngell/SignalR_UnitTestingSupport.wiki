@@ -26,7 +26,7 @@ For example:
 //Mock for Microsoft.AspNetCore.SignalR.Hub.Context
 public Mock<HubCallerContext> ContextMock { get; internal set; }
 ```
-It has only two setups.
+**It has only two setups.**
 ```csharp 
 ContextMock.Setup(x => x.Items).Returns(ItemsFake);
 
