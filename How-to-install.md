@@ -32,3 +32,6 @@ https://www.nuget.org/packages/MSTest.TestAdapter/
 
 If your tests are not even detected, install ```Microsoft.Net.Test.Sdk``` nuget :)                       
 https://www.nuget.org/packages/Microsoft.NET.Test.Sdk/
+
+EF Core error after update for ASP.NET Core 3.0:
+[Help with migration from ASP.NET Core 2.1 or 2.2 to 3.0](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Help-with-migration-from-netcore2.1-or-netcore2.2-to-netcore3.0-for-SignalR_UnitTestingSupport2.0)
