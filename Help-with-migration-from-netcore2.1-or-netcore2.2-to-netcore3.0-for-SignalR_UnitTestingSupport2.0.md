@@ -1,3 +1,5 @@
+# This informations are dedicated to Entity Framework Core users. If you are not using EF Core, but something else (NHibernate for example), then you shouldn`t have any problems with migration.
+
 >### Because Microsoft made some breaking changes in ASP.NET Core and now Entity Framework Core and related with Entity Framework core libs are no longer part of ASP.NET Core by default. You need add them to your project by yourself.
 
 If you getting any errors after update to netcore3.0, for example:
