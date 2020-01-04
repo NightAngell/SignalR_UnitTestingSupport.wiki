@@ -1,4 +1,4 @@
-[Help with migration from ASP.NET Core 2.1 or 2.2 to 3.0 [EF Core problem]](https://github.com/NightAngell/SignalR_UnitTestingSupport/wiki/Help-with-migration-from-netcore2.1-or-netcore2.2-to-netcore3.0-for-SignalR_UnitTestingSupport2.0)For AspNetCore 2.1+.
+For AspNetCore 2.1+.
 ## To use this lib you need basic knowleage about:
 Moq: https://github.com/Moq/moq4/wiki/Quickstart
 
