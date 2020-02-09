@@ -43,7 +43,7 @@
    //Clients
    //  .All
    //     .NotifyAboutSomethingAwesome("First argument", "SecondArgument");
-   service.NotifyAllAboutSomething();
+   exampleService.NotifyAllAboutSomething();
 
    //Assert
    iHubContextSupport.ClientsAllMock
@@ -68,7 +68,7 @@ public void TestedMethodName_TestScenario_ExpectedResult()
    //_exampleGenericHub
    //    .Groups
    //       .AddToGroupAsync("connId", "groupName");
-   service.AddUserToChatRoom("groupName");
+   exampleService.AddUserToChatRoom("groupName");
 
    //Assert
    iHubContextSupport
