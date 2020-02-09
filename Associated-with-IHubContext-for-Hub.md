@@ -44,7 +44,7 @@
    //  .Clients
    //    .All
    //     .SendAsync("NotifyAboutSomethingAwesome", "First argument", "SecondArgument");
-   service.NotifyAllAboutSomething();
+   exampleService.NotifyAllAboutSomething();
 
    //Assert
    //Here we must use SendCoreAsync instead of SendAsync, 
@@ -75,7 +75,7 @@ public void TestedMethodName_TestScenario_ExpectedResult()
    //_exampleNonGenericHub
    //    .Groups
    //       .AddToGroupAsync("connId", "groupName");
-   service.AddUserToChatRoom("groupName");
+   exampleService.AddUserToChatRoom("groupName");
 
    //Assert
    iHubContextSupport
