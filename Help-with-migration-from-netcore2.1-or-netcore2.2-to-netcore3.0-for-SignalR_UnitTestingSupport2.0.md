@@ -14,4 +14,4 @@ If problem was related to my lib, now should be resolved. But feel free to open 
 
 
 ***
-Remember,to add `Microsoft.EntityFrameworkCore` to your main project (If you use EF Core). Also, you need to add `Microsoft.EntityFrameworkCore.Tools` to enable **migrations**.
+Remember,to add `Microsoft.EntityFrameworkCore` to your main project (If you use EF Core). Also, you need to add `Microsoft.EntityFrameworkCore.Tools` to enable **migrations**. Also remember to add nuget related to your database provider for example for SqlServer: `Microsoft.EntityFrameworkCore.SqlServer`
