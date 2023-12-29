@@ -3,6 +3,7 @@
 2. net5 - 5.0.0
 3. net6.0 - 6.0.0
 4. net7.0 - 7.0.0
+5. net8.0 - 8.0.0
 
 # How to install
 #### 1. Using Visual Studio Nuget Package Manager
